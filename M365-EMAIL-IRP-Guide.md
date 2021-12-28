@@ -329,7 +329,7 @@ Update Defenses Platform
 - [ ] Update Procedures
 - [ ] Configure new and update existing Detection Rules
 
-## Main Checklist Actions
+## Main Checklist Action
 
 - [ ] Review initial phishing email
 - [ ] Get the list of users who got this email
@@ -355,6 +355,37 @@ Update Defenses Platform
 - [ ] Investigate the device ID found
 - [ ] Investigate each App ID
 
+### IR Metrics
+- [ ] DateTime Occurred
+- [ ] DateTime Detected
+- [ ] DateTime Contained
+- [ ] DateTime Expelled
+- [ ] DateTime Owner Notified
+- [ ] DateTime Escalated
+- [ ] Recommended Mitigation
+- [ ] Severity
+- [ ] Source Use Case
+- [ ] Source Signature
+- [ ] Origination
+- [ ] MITRE ATT&CK Technique
+- [ ] Average Cost Per Incident
+- [ ] Average Time to Detect
+- [ ] Average Time to Escalate
+- [ ] Average Time to Contain
+- [ ] Average Time to Triage
+- [ ] Average Time to Expel
+- [ ] Average Time to Notify
+- [ ] Average Time to Closure
+- [ ] Incidents Opened in a given time frame
+- [ ] Incidents Closed in a given time frame
+- [ ] Count of Incidents per Recommended Mitigation
+- [ ] Count of Incidents per Severity
+- [ ] Count of Incidents per Severity Not Reviewed Within Required Time
+- [ ] Count of Incidents per Alert/Rule/Signature
+- [ ] Count of Incidents per Use Case
+- [ ] Count of False Positive Incidents Per Use Case
+- [ ] Count of Incidents per Attack Technique
+
 # Incident Response Best Practices
 
 * Try to identify the scope of the attack operation.
@@ -377,11 +408,10 @@ Update Defenses Platform
 * Consider the Incident Command System (ICS) for crisis management
 * If you don’t have a permanent organization that manages security incidents, we recommend using the ICS as a temporary organizational structure to address the crisis.
 * Keep ongoing daily operations intact and ensure that normal security operations are not entirely sidelined to support incident investigations. This work still needs to be done.
-* Many significant incidents result in purchasing expensive security tools under pressure that is never deployed or used. If you can’t deploy and use a tool during the investigation, including hiring and training additional staff with the skill sets needed to operate the tool, defer acquisition until after you finish the investigation.
+* Many significant incidents result in purchasing expensive security tools under pressure never deployed or used. If you can’t deploy and use a tool during the investigation, including hiring and training additional staff with the skill sets needed to operate the tool, defer acquisition until after you finish the investigation.
 * Confirm you can escalate questions and issues to deep experts on critical platforms. This may require access to the operating system and application vendor for business-critical systems and enterprise-wide components such as desktops and servers.
 * Set clear guidelines and expectations for the flow of information between senior incident response leaders and organization stakeholders. See incident response planning for more details.
 * Password resets should focus first on known compromised accounts based on your investigation and are potentially administrator or service accounts. If warranted, user passwords should be reset only staged and controlled.
 * Unless you face an imminent threat of losing business-critical data, you should plan a consolidated operation to rapidly remediate all compromised resources versus remediating compromised resources as you find them. Compressing this time window will make it difficult for attack operators to adapt and maintain persistence.
 * Research and use the capabilities of tools you have already deployed before trying to deploy and learn a new tool during a recovery.
 * As practical, you should take steps to limit the information available to adversaries about the recovery operation. Adversaries typically have access to all production data and email in a significant cybersecurity incident. But in reality, most attackers don’t have time to monitor all your communications.
-
