@@ -329,7 +329,7 @@ Update Defenses Platform
 - [ ] Update Procedures
 - [ ] Configure new and update existing Detection Rules
 
-## Main Checklist Action
+## Main Checklist Actions
 
 - [ ] Review initial phishing email
 - [ ] Get the list of users who got this email
